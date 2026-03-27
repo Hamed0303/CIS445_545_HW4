@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        .profile-card {
+            background: white;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .banner{
+            height: 140px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+        }
+
+        .avatar{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-top: -60px;
+            object-fit: cover;
+            background: #ddd;
+    }
+
+    .content {
+        padding: 20px 28px 28px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        color: #222;
+        margin-bottom: 8px;
+    }
+
+    .role {
+        color: #6b7280;
+        font-size: 1rem;
+        margin-bottom: 16px;
+    }
+
+    .bio {
+        color: #374151;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .info {
+        text-align: left;
+        background: #f9fafb;
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+
+    .info p {
+        margin-bottom: 10px;
+        color: #374151;
+        font-size: 0.95rem;
+    }
+
+    .info p:last-child {
+        margin-bottom: 0;
+    }
+
+    .socials {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .social a:hover {
+        background: #3730a3;
+    }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="banner"></div>
+        <img
+        class="avatar"
+        src="profile.jpeg" 
+        alt="Profile Picture"
+        >
+
+    <div class="content">
+        <h1>Hamed Abdul Baseer</h1>
+        <p class="role">Data Engineering | Student</p>
+
+        <p class="bio">
+            Hello! I am a creative and curious person who enjoys building data science projects,
+            learning new skills and sharing ideas with others.
+        </p>
+
+        <div class="info">
+            <p><strong>Location:</strong> Peoria, United States of America</p>
+            <p><strong>Email:</strong>hamedabdulbaseer@mail.bradley.edu</p>
+            <p><strong>Interests:</strong> Reading</p>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/dashboard">Github</a>
+            <a href="www.linkedin.com/in/hamed-abdul-baseer">Linkedin</a>
+            <a href="https://github.com/Hamed0303/Portfolio">Portfolio</a>
+        </div>
+    </div>
+    </div>
+    
+</body>
+</html>
